@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Хабр — Flask — Компании</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-200">
+<header class="border-b border-gray-800">
+<div class="justify-between items-center flex gap-6 bg-gray-900">
+<div class="max-w-screen-xl mx-auto px-6">
+<div class="hidden lg:flex items-center justify-between text-sm text-gray-400 py-2">
+<nav class="flex items-center gap-6">
+<a class="justify-between flex hover:text-gray-200 items-center gap-6" href="#">Как стать автором</a>
+<a class="hover:text-gray-200" href="#">Учиться новому</a>
+<a class="hover:text-gray-200" href="#">Моя лента</a>
+<a class="hover:text-gray-200" href="#">Все потоки</a>
+</nav>
+<div class="flex items-center gap-5">
+<a class="hover:text-gray-200" href="#">🔍</a>
+<a class="hover:text-gray-200" href="#">🔔</a>
+<a class="hover:text-gray-200" href="#">⛶</a>
+<a class="hover:text-gray-200" href="#">🧑</a>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-900">
+<div class="max-w-screen-xl mx-auto px-6">
+<div class="flex items-center justify-between py-4">
+<div class="flex items-center gap-4">
+<button class="lg:hidden text-xl">☰</button>
+<a class="text-2xl font-semibold" href="#">Хабр</a>
+<nav class="hidden md:flex items-center gap-3">
+<a class="justify-between px-3 text-sm rounded gap-6 py-1 items-center flex bg-gray-800" href="#">Все потоки</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<a class="md:hidden text-xl" href="#">🔍</a>
+<a class="hidden md:inline" href="#">🔍</a>
+<a class="hidden md:inline" href="#">🔔</a>
+<a class="" href="#">🧑</a>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main>
+<div class="max-w-screen-xl mx-auto px-6">
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-6 py-6">
+<section class="lg:col-span-2 space-y-6">
+<div class="bg-gray-800/60 rounded-xl border border-gray-700 p-5">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="text-pink-400 text-sm">
+<div class="flex items-center gap-2">
+<span class="text-xl">🌶</span>
+<span class="font-semibold">0.99</span>
+</div>
+<div class="text-xs text-gray-400">Рейтинг</div>
+</div>
+<div>
+<h1 class="text-4xl font-semibold">Flask *</h1>
+<p class="text-sm text-gray-400 mt-1">Микрофреймворк для создания сайтов на базе Python</p>
+</div>
+</div>
+<a class="px-4 py-2 border border-lime-500 text-lime-400 rounded hover:bg-lime-500/10" href="#">Подписаться</a>
+</div>
+<nav class="mt-6 border-b border-gray-700">
+<ul class="flex-wrap justify-between text-sm items-center flex gap-6">
+<li><a class="py-3 inline-block text-gray-400 hover:text-white" href="#">СТАТЬИ</a></li>
+<li><a class="py-3 inline-block text-gray-400 hover:text-white" href="#">ПОСТЫ</a></li>
+<li><a class="py-3 inline-block text-gray-400 hover:text-white" href="#">НОВОСТИ</a></li>
+<li><a class="py-3 inline-block text-gray-400 hover:text-white" href="#">АВТОРЫ</a></li>
+<li><a class="py-3 inline-block border-b-2 border-sky-500 text-white" href="#">КОМПАНИИ</a></li>
+</ul>
+</nav>
+<div class="mt-4">
+<div class="relative">
+<input class="w-full bg-gray-900/60 border border-gray-700 rounded-md py-2 pl-3 pr-10 text-sm placeholder-gray-500 focus:outline-none focus:ring-0 focus:border-gray-500" placeholder="Поиск" type="text"/>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400">🔍</span>
+</div>
+</div>
+</div>
+<section aria-label="Список компаний" class="bg-gray-800/60 rounded-xl border border-gray-700 divide-y divide-gray-700">
+<!-- Item -->
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип Домклик" class="rounded-lg" src="https://placehold.co/44x44?text=D"/>
+<div class="flex-1">
+<div class="font-medium">Домклик</div>
+<div class="text-sm text-gray-400">Место силы</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">32</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип Timeweb Cloud" class="rounded-lg" src="https://placehold.co/44x44?text=T"/>
+<div class="flex-1">
+<div class="font-medium">Timeweb Cloud</div>
+<div class="text-sm text-gray-400">То самое облако</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">28</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип Selectel" class="rounded-lg" src="https://placehold.co/44x44?text=S"/>
+<div class="flex-1">
+<div class="font-medium">Selectel</div>
+<div class="text-sm text-gray-400">IT‑инфраструктура для бизнеса</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">19</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип Онлайн-кинотеатр Иви" class="rounded-lg" src="https://placehold.co/44x44?text=И"/>
+<div class="flex-1">
+<div class="font-medium">Онлайн‑кинотеатр Иви</div>
+<div class="text-sm text-gray-400">Мы открываем для людей многообразие мира кино</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">18</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип FirstVDS" class="rounded-lg" src="https://placehold.co/44x44?text=F"/>
+<div class="flex-1">
+<div class="font-medium">FirstVDS</div>
+<div class="text-sm text-gray-400">Виртуальные серверы в ДЦ в Москве и Амстердаме</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">14</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип МТС" class="rounded-lg" src="https://placehold.co/44x44?text=M"/>
+<div class="flex-1">
+<div class="font-medium">МТС</div>
+<div class="text-sm text-gray-400">Про жизнь и развитие в IT</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">9</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип Уральский центр систем безопасности" class="rounded-lg" src="https://placehold.co/44x44?text=У"/>
+<div class="flex-1">
+<div class="font-medium">Уральский центр систем безопасности</div>
+<div class="text-sm text-gray-400">Компания</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">9</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип Exolve" class="rounded-lg" src="https://placehold.co/44x44?text=E"/>
+<div class="flex-1">
+<div class="font-medium">Exolve</div>
+<div class="text-sm text-gray-400">Конструктор омниканальных диалогов для бизнеса</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">4</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип Amvera" class="rounded-lg" src="https://placehold.co/44x44?text=A"/>
+<div class="flex-1">
+<div class="font-medium">Amvera</div>
+<div class="text-sm text-gray-400">Amvera — облако для хостинга IT‑приложений</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">2</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип Мегафон" class="rounded-lg" src="https://placehold.co/44x44?text=М"/>
+<div class="flex-1">
+<div class="font-medium">МегаФон</div>
+<div class="text-sm text-gray-400">Компания</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">1</div>
+</a>
+<a class="flex items-center gap-4 p-4 hover:bg-gray-800" href="#">
+<img alt="Логотип OTUS" class="rounded-lg" src="https://placehold.co/44x44?text=O"/>
+<div class="flex-1">
+<div class="font-medium">OTUS</div>
+<div class="text-sm text-gray-400">Развиваем технологии, обучая их создателей</div>
+</div>
+<div class="text-sky-400 text-sm font-semibold">1</div>
+</a>
+</section>
+</section>
+<aside class="space-y-6">
+<section class="bg-gray-800/60 rounded-xl border border-gray-700 overflow-hidden">
+<img alt="Рекламный баннер" class="w-full h-auto" src="https://placehold.co/600x780?text=Реклама"/>
+<div class="p-4">
+<a class="inline-block px-4 py-2 rounded-full bg-gray-900 text-gray-200 border border-gray-700 hover:bg-gray-800" href="#">Посмотреть ⛶</a>
+</div>
+</section>
+<section class="bg-gray-800/60 rounded-xl border border-gray-700">
+<div class="p-4 border-b border-gray-700">
+<h2 class="text-2xl font-semibold">Вклад компаний</h2>
+</div>
+<div class="p-4 space-y-4">
+<!-- Row -->
+<div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<img alt="Домклик" class="rounded" src="https://placehold.co/20x20?text=D"/>
+<span>Домклик</span>
+</div>
+<span class="text-lime-400 font-semibold">32.0</span>
+</div>
+<div class="mt-2 h-1.5 bg-gray-700 rounded">
+<div class="h-full bg-lime-500 rounded" style="width: 90%"></div>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<img alt="Timeweb Cloud" class="rounded" src="https://placehold.co/20x20?text=T"/>
+<span>Timeweb Cloud</span>
+</div>
+<span class="text-lime-400 font-semibold">28.0</span>
+</div>
+<div class="mt-2 h-1.5 bg-gray-700 rounded">
+<div class="h-full bg-lime-500 rounded" style="width: 80%"></div>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<img alt="Selectel" class="rounded" src="https://placehold.co/20x20?text=S"/>
+<span>Selectel</span>
+</div>
+<span class="text-lime-400 font-semibold">19.0</span>
+</div>
+<div class="mt-2 h-1.5 bg-gray-700 rounded">
+<div class="h-full bg-lime-500 rounded" style="width: 60%"></div>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<img alt="Онлайн-кинотеатр Иви" class="rounded" src="https://placehold.co/20x20?text=И"/>
+<span>Онлайн‑кинотеатр Иви</span>
+</div>
+<span class="text-lime-400 font-semibold">18.0</span>
+</div>
+<div class="mt-2 h-1.5 bg-gray-700 rounded">
+<div class="h-full bg-lime-500 rounded" style="width: 56%"></div>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<img alt="FirstVDS" class="rounded" src="https://placehold.co/20x20?text=F"/>
+<span>FirstVDS</span>
+</div>
+<span class="text-lime-400 font-semibold">14.0</span>
+</div>
+<div class="mt-2 h-1.5 bg-gray-700 rounded">
+<div class="h-full bg-lime-500 rounded" style="width: 44%"></div>
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<img alt="МТС" class="rounded" src="https://placehold.co/20x20?text=M"/>
+<span>МТС</span>
+</div>
+<span class="text-lime-400 font-semibold">9.0</span>
+</div>
+<div class="mt-2 h-1.5 bg-gray-700 rounded">
+<div class="h-full bg-lime-500 rounded" style="width: 30%"></div>
+</div>
+</div>
+<a class="block text-sky-400 text-sm mt-2" href="#">100 лучших компаний</a>
+</div>
+</section>
+<section class="bg-gray-800/60 rounded-xl border border-gray-700">
+<div class="p-4 border-b border-gray-700">
+<h2 class="text-2xl font-semibold">Читают сейчас</h2>
+</div>
+<ul class="p-4 space-y-5">
+<li>
+<a class="block hover:text-white" href="#">
+                  Не лезь туда: 47 лет не оцифровывали, и нормально же работало
+                </a>
+<div class="mt-2 text-xs text-gray-400 flex items-center gap-3">
+<span>30K</span>
+<span class="text-green-400">+368</span>
+</div>
+</li>
+<li>
+<a class="block hover:text-white" href="#">
+                  Как я покинул сетевика на счетах пароля и SSH и чем это закончилось
+                </a>
+<div class="mt-2 text-xs text-gray-400 flex items-center gap-3">
+<span>42K</span>
+<span class="text-green-400">+890</span>
+</div>
+</li>
+<li>
+<a class="block hover:text-white" href="#">
+                  СМИ: «В России представили новый отечественный мессенджер „Молния“»
+                </a>
+<div class="mt-2 text-xs text-gray-400 flex items-center gap-3">
+<span>22K</span>
+<span class="text-green-400">+110</span>
+</div>
+</li>
+<li>
+<a class="block hover:text-white" href="#">
+                  Студенты‑программисты в США искали месяц работу не по специальности
+                </a>
+<div class="mt-2 text-xs text-gray-400 flex items-center gap-3">
+<span>37K</span>
+<span class="text-green-400">+202</span>
+</div>
+</li>
+<li>
+<a class="block hover:text-white" href="#">
+                  Я купил железо, построил капсулу и заработал 20 млн за год
+                </a>
+<div class="mt-2 text-xs text-gray-400 flex items-center gap-3">
+<span>46K</span>
+<span class="text-green-400">+74</span>
+</div>
+</li>
+<li>
+<a class="block hover:text-white" href="#">
+                  Dungeons&amp;Education: смотрим, как герои проходят свой путь в IT
+                </a>
+<div class="mt-2 text-xs text-gray-400 flex items-center gap-3">
+<span>Турбо</span>
+</div>
+</li>
+</ul>
+</section>
+</aside>
+</section>
+</div>
+</main>
+<footer class="mt-8 border-t border-gray-800">
+<!-- Desktop/tablet footer -->
+<div class="hidden md:block">
+<div class="max-w-screen-xl mx-auto px-6">
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 py-10 text-gray-400">
+<div>
+<h3 class="font-semibold text-gray-200 mb-4">Ваш аккаунт</h3>
+<ul class="space-y-2">
+<li><a class="hover:text-gray-200" href="#">Профиль</a></li>
+<li><a class="hover:text-gray-200" href="#">Трекер</a></li>
+<li><a class="hover:text-gray-200" href="#">Диплом</a></li>
+<li><a class="hover:text-gray-200" href="#">Настройки</a></li>
+<li><a class="hover:text-gray-200" href="#">ПДД</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold text-gray-200 mb-4">Разделы</h3>
+<ul class="space-y-2">
+<li><a class="hover:text-gray-200" href="#">Статьи</a></li>
+<li><a class="hover:text-gray-200" href="#">Новости</a></li>
+<li><a class="hover:text-gray-200" href="#">Хабы</a></li>
+<li><a class="hover:text-gray-200" href="#">Компании</a></li>
+<li><a class="hover:text-gray-200" href="#">Авторы</a></li>
+<li><a class="hover:text-gray-200" href="#">Песочница</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold text-gray-200 mb-4">Информация</h3>
+<ul class="space-y-2">
+<li><a class="hover:text-gray-200" href="#">Устройство сайта</a></li>
+<li><a class="hover:text-gray-200" href="#">Для авторов</a></li>
+<li><a class="hover:text-gray-200" href="#">Для компаний</a></li>
+<li><a class="hover:text-gray-200" href="#">Документы</a></li>
+<li><a class="hover:text-gray-200" href="#">Соглашение</a></li>
+<li><a class="hover:text-gray-200" href="#">Конфиденциальность</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold text-gray-200 mb-4">Услуги</h3>
+<ul class="space-y-2">
+<li><a class="hover:text-gray-200" href="#">Корпоративный блог</a></li>
+<li><a class="hover:text-gray-200" href="#">Медийная реклама</a></li>
+<li><a class="hover:text-gray-200" href="#">Нативные проекты</a></li>
+<li><a class="hover:text-gray-200" href="#">Образовательные программы</a></li>
+<li><a class="hover:text-gray-200" href="#">Стартапы</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Mobile footer -->
+<div class="md:hidden">
+<div class="max-w-screen-xl mx-auto px-6">
+<div class="py-8">
+<h2 class="text-center text-2xl font-semibold mb-6">Хабр</h2>
+<div class="flex justify-center gap-6 text-3xl mb-6">
+<a aria-label="VK" href="#">🅅</a>
+<a aria-label="Telegram" href="#">✈️</a>
+<a aria-label="YouTube" href="#">▶️</a>
+<a aria-label="X" href="#">✦</a>
+</div>
+<div class="space-y-4">
+<a class="flex items-center justify-between gap-3 w-full border border-gray-700 rounded-md px-4 py-3" href="#">
+<span>🌐 Настройка языка</span>
+<span>⛶</span>
+</a>
+<a class="flex items-center justify-between gap-3 w-full border border-gray-700 rounded-md px-4 py-3" href="#">
+<span>Техническая поддержка</span>
+<span>⛶</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800">
+<div class="max-w-screen-xl mx-auto px-6">
+<div class="flex items-center justify-between text-xs text-gray-500 py-6">
+<div>© 2006–2025, Habr</div>
+<div class="hidden md:flex gap-6">
+<a class="hover:text-gray-300" href="#">Техническая поддержка</a>
+<a class="hover:text-gray-300" href="#">Настройка языка</a>
+</div>
+<div class="md:hidden flex gap-4 text-xl">
+<a aria-label="VK" href="#">🅅</a>
+<a aria-label="Telegram" href="#">✈️</a>
+<a aria-label="YouTube" href="#">▶️</a>
+<a aria-label="X" href="#">✦</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>

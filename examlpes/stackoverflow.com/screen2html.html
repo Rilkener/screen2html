@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Newest Questions - Mock</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+  <div class="max-w-screen-xl mx-auto px-6">
+    <header class="py-4">
+      <nav class="flex items-center gap-4">
+        <button class="lg:hidden text-xl">☰</button>
+        <a href="#" class="flex items-center gap-2">
+          <span class="text-orange-500 text-2xl">⬤</span>
+          <span class="font-semibold hidden sm:inline">Stack Overflow</span>
+        </a>
+        <div class="flex-1 hidden md:flex items-center">
+          <span class="text-gray-500 mr-2">⌕</span>
+          <input type="text" placeholder="Search..." class="w-full border rounded px-3 py-2">
+        </div>
+        <a href="#" class="hidden sm:inline text-sm text-gray-600">Products</a>
+        <a href="#" class="hidden sm:inline text-sm text-gray-600">For Teams</a>
+        <div class="ml-auto flex items-center gap-2">
+          <a href="#" class="px-3 py-1 border rounded text-sm">Log in</a>
+          <a href="#" class="px-3 py-1 rounded text-sm text-white bg-orange-500">Sign up</a>
+        </div>
+      </nav>
+      <div class="mt-3 md:hidden">
+        <input type="text" placeholder="Search..." class="w-full border rounded px-3 py-2">
+      </div>
+    </header>
+
+    <section class="grid lg:grid-cols-12 gap-6">
+      <aside class="hidden lg:block lg:col-span-2">
+        <nav class="text-sm">
+          <ul class="space-y-1">
+            <li><a href="#" class="block px-3 py-2 rounded hover:bg-gray-100">Home</a></li>
+            <li><a href="#" class="block px-3 py-2 rounded bg-gray-100 font-medium">Questions</a></li>
+            <li><a href="#" class="block px-3 py-2 rounded hover:bg-gray-100">Tags</a></li>
+            <li><a href="#" class="block px-3 py-2 rounded hover:bg-gray-100">Users</a></li>
+            <li><a href="#" class="block px-3 py-2 rounded hover:bg-gray-100">Companies</a></li>
+          </ul>
+          <div class="mt-6">
+            <h3 class="text-xs uppercase text-gray-500 px-3 mb-2">Collectives</h3>
+            <div class="space-y-2">
+              <a href="#" class="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100">
+                <span class="text-blue-500">⬤</span><span>AWS</span>
+              </a>
+              <a href="#" class="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100">
+                <span class="text-sky-500">⬤</span><span>Microsoft Azure</span>
+              </a>
+              <a href="#" class="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100">
+                <span class="text-indigo-500">⬤</span><span>PHP</span>
+              </a>
+            </div>
+          </div>
+        </nav>
+      </aside>
+
+      <main class="lg:col-span-7">
+        <header class="mb-4">
+          <div class="flex items-center justify-between">
+            <h1 class="text-4xl font-semibold">Newest Questions</h1>
+            <a href="#" class="hidden sm:inline px-4 py-2 rounded text-white bg-blue-600">Ask Question</a>
+          </div>
+          <div class="mt-2 flex items-center justify-between">
+            <div class="text-sm text-gray-500">24,206,130 questions</div>
+            <div class="flex items-center gap-2 text-sm">
+              <a href="#" class="px-2 py-1 rounded border">Newest</a>
+              <a href="#" class="px-2 py-1 rounded border">Active</a>
+              <a href="#" class="px-2 py-1 rounded border">Bountied</a>
+              <a href="#" class="px-2 py-1 rounded border">Unanswered</a>
+              <a href="#" class="px-2 py-1 rounded border">⛶ Filter</a>
+            </div>
+          </div>
+        </header>
+
+        <section class="divide-y divide-gray-200 bg-white border rounded">
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 lg:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">293</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center bg-green-50 border-green-600 text-green-700"><span class="font-semibold">13</span> answers ✓</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">41k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9 lg:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">Best way to allow plugins for a PHP application</a></h2>
+                <p class="text-sm text-gray-700 mt-1">I am starting a new web application in PHP and I'm trying to create something that people can extend via a plugin interface...</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">php</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">plugins</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">architecture</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">hook</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 12:50</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">115</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center bg-green-50 border-green-600 text-green-700"><span class="font-semibold">8</span> answers ✓</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">8k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">Reliable timer in a console application</a></h2>
+                <p class="text-sm text-gray-700 mt-1">I am aware that in .NET the chosen thread class can affect timing. I have chosen a threaded timer...</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">c#</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">.net</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">timers</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 12:53</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">154</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center bg-green-50 border-green-600 text-green-700"><span class="font-semibold">9</span> answers ✓</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">32k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">Check for changes on a SQL Server table?</a></h2>
+                <p class="text-sm text-gray-700 mt-1">What is the structure of the database in my way? Preferred programming environment is .NET and C#...</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">sql-server</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">database</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">trigger</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 12:55</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">97</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">5</span> answers</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">9k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">How to unload a ByteArray using Actionscript 3?</a></h2>
+                <p class="text-sm text-gray-700 mt-1">I created a ByteArray from an ActionScript 3 library and tried unloading...</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">flash</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">actionscript-3</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 12:56</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">178</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center bg-green-50 border-green-600 text-green-700"><span class="font-semibold">12</span> answers ✓</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">27k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">How to use the socket API in C++ on z/OS</a></h2>
+                <p class="text-sm text-gray-700 mt-1">I'm having issues getting the sockets API to work properly in C++ on z/OS...</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">c++</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">sockets</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">mainframe</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 12:57</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">199</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center bg-green-50 border-green-600 text-green-700"><span class="font-semibold">7</span> answers ✓</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">100k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">Throw an error preventing a table update in a MySQL trigger</a></h2>
+                <p class="text-sm text-gray-700 mt-1">If I have a trigger before the update on a table, how can I throw an error that prevents the update?</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">mysql</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">database</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">trigger</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 12:58</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">356</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center bg-green-50 border-green-600 text-green-700"><span class="font-semibold">23</span> answers ✓</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">74k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">What is the fastest way to get the value of π?</a></h2>
+                <p class="text-sm text-gray-700 mt-1">I'm looking for the fastest way to obtain the value of pi, as a personal challenge...</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">performance</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">algorithm</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">math</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 13:01</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">200</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">9</span> answers</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">89k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">Binary Data in MySQL</a></h2>
+                <p class="text-sm text-gray-700 mt-1">How do I store binary data in MySQL? Which data type is recommended for large binary objects?</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">mysql</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">binary-data</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">data-storage</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 13:05</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4">
+            <div class="grid grid-cols-12 gap-4">
+              <div class="col-span-12 md:col-span-3 flex md:flex-col gap-3 text-sm text-gray-600">
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">516</span> votes</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">43</span> answers</div>
+                <div class="border rounded px-2 py-1 text-center"><span class="font-semibold">195k</span> views</div>
+              </div>
+              <div class="col-span-12 md:col-span-9">
+                <h2 class="text-2xl font-semibold text-blue-700 hover:underline"><a href="#">Difference between Math.Floor() and Math.Truncate()</a></h2>
+                <p class="text-sm text-gray-700 mt-1">What's the difference between Math.Floor() and Math.Truncate() methods in .NET?</p>
+                <div class="mt-2 flex flex-wrap items-center gap-2">
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">c#</a>
+                  <a href="#" class="px-2 py-1 rounded bg-blue-50 text-blue-700 text-xs">math</a>
+                  <div class="ml-auto flex items-center gap-2 text-xs text-gray-500">
+                    <img src="https://placehold.co/24x24" alt="user avatar" class="rounded">
+                    <span>asked Aug 1, 2008 at 13:10</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="mt-4 flex items-center justify-between">
+          <div class="flex items-center gap-2 text-sm">
+            <a href="#" class="px-2 py-1 border rounded">Prev</a>
+            <a href="#" class="px-2 py-1 border rounded">…</a>
+            <a href="#" class="px-2 py-1 border rounded">161372</a>
+            <a href="#" class="px-2 py-1 border rounded">161373</a>
+            <a href="#" class="px-2 py-1 border rounded bg-orange-500 text-white">161374</a>
+            <a href="#" class="px-2 py-1 border rounded">Next</a>
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <span>per page</span>
+            <a href="#" class="px-2 py-1 border rounded">15</a>
+            <a href="#" class="px-2 py-1 border rounded">30</a>
+            <a href="#" class="px-2 py-1 border rounded">50</a>
+          </div>
+        </section>
+      </main>
+
+      <aside class="lg:col-span-3 space-y-4">
+        <img src="https://placehold.co/300x250?text=Ad" alt="Survey promotion" class="w-full rounded border bg-white">
+        <section class="bg-yellow-50 border rounded p-4">
+          <h3 class="font-semibold mb-2">The Overflow Blog</h3>
+          <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+            <li>AI isn’t stealing your job. It’s helping you find it</li>
+            <li>The future of YOU is you (and You)</li>
+          </ul>
+        </section>
+        <section class="bg-white border rounded p-4">
+          <h3 class="font-semibold mb-2">Featured on Meta</h3>
+          <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+            <li>Upcoming changes on Stack Overflow and across the Stack Exchange network…</li>
+            <li>Further experimentation with Comment Reputation Requirements</li>
+            <li>Updates on community-led features</li>
+          </ul>
+        </section>
+        <section class="bg-white border rounded p-4">
+          <h3 class="font-semibold mb-3">Collectives</h3>
+          <div class="space-y-3">
+            <div class="flex items-start gap-3">
+              <div class="text-blue-600 mt-1">⬤</div>
+              <div class="flex-1">
+                <div class="font-medium">AWS</div>
+                <p class="text-sm text-gray-500">A collective for developers who use Amazon Web Services.</p>
+                <a href="#" class="text-sm text-blue-700">Join</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="text-sky-600 mt-1">⬤</div>
+              <div class="flex-1">
+                <div class="font-medium">Microsoft Azure</div>
+                <p class="text-sm text-gray-500">Q&A for Azure services, infrastructure and more.</p>
+                <a href="#" class="text-sm text-blue-700">Join</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="text-indigo-600 mt-1">⬤</div>
+              <div class="flex-1">
+                <div class="font-medium">PHP</div>
+                <p class="text-sm text-gray-500">A collective for PHP developers.</p>
+                <a href="#" class="text-sm text-blue-700">Join</a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="bg-white border rounded p-4">
+          <h3 class="font-semibold mb-2">Hot Network Questions</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="text-blue-700 hover:underline">Statistical proof or physics?</a></li>
+            <li><a href="#" class="text-blue-700 hover:underline">Short story using AI to predict crime</a></li>
+            <li><a href="#" class="text-blue-700 hover:underline">Why did width collapse in an absolutely positioned child?</a></li>
+            <li><a href="#" class="text-blue-700 hover:underline">Can PI’s shares be traded?</a></li>
+            <li><a href="#" class="text-blue-700 hover:underline">Curvy seam on a free space?</a></li>
+          </ul>
+          <a href="#" class="text-sm text-blue-700 block mt-2">more hot questions</a>
+        </section>
+      </aside>
+    </section>
+
+    <footer class="mt-10 bg-gray-900 text-gray-300 rounded">
+      <div class="px-6 py-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-orange-500">⬤</span>
+            <span class="font-semibold">STACK OVERFLOW</span>
+          </div>
+          <ul class="text-sm space-y-2">
+            <li><a href="#" class="hover:underline">Questions</a></li>
+            <li><a href="#" class="hover:underline">Help</a></li>
+            <li><a href="#" class="hover:underline">Chat</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-3">PRODUCTS</h3>
+          <ul class="text-sm space-y-2">
+            <li><a href="#" class="hover:underline">Teams</a></li>
+            <li><a href="#" class="hover:underline">Advertising</a></li>
+            <li><a href="#" class="hover:underline">Talent</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-3">COMPANY</h3>
+          <ul class="text-sm space-y-2">
+            <li><a href="#" class="hover:underline">About</a></li>
+            <li><a href="#" class="hover:underline">Press</a></li>
+            <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+            <li><a href="#" class="hover:underline">Terms of Service</a></li>
+            <li><a href="#" class="hover:underline">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-3">STACK EXCHANGE NETWORK</h3>
+          <ul class="text-sm space-y-2">
+            <li><a href="#" class="hover:underline">Technology</a></li>
+            <li><a href="#" class="hover:underline">Science</a></li>
+            <li><a href="#" class="hover:underline">Culture & recreation</a></li>
+            <li><a href="#" class="hover:underline">Business</a></li>
+            <li><a href="#" class="hover:underline">API</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="px-6 py-4 text-xs text-gray-400 border-t border-gray-800">Blog • Facebook • Twitter • LinkedIn • Instagram • © 2025 Stack Exchange Inc.</div>
+    </footer>
+  </div>
+</body>
+
+</html>
